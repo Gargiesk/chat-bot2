@@ -1,0 +1,101 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hey",
+        "How are you",
+        "Is anyone there?",
+        "Hello",
+        "Good day",
+        "Whats up",
+        "hi there",
+        "hello there"
+      ],
+      "responses": [
+        "Hello!",
+        "Good to see you again!",
+        "Hi there, how can I help?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "See you later",
+        "Goodbye",
+        "Nice chatting to you, bye",
+        "Till next time"
+      ],
+      "responses": [
+        "See you!",
+        "Have a great time!",
+        "Bye! Come back again soon."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks",
+        "Thank you",
+        "That's helpful",
+        "Thank's a lot!"
+      ],
+      "responses": [
+        "Happy to help!",
+        "Any time!",
+        "My pleasure"
+      ]
+    },
+    {
+      "tag": "about",
+      "patterns": [
+        "What is this chatbot?",
+        "Who are you?",
+        "What can you do?",
+        "Tell me about yourself"
+      ],
+      "responses": [
+        "I am a simple AI chatbot designed to answer basic questions.",
+        "I'm a chatbot! I can respond to your queries based on my training data."
+      ]
+    },
+    {
+      "tag": "name",
+      "patterns": [
+        "What's your name?",
+        "Do you have a name?",
+        "Who created you?"
+      ],
+      "responses": [
+        "I don't have a name. I am a machine.",
+        "You can call me Chatbot.",
+        "I was created using Python."
+      ]
+    },
+    {
+      "tag": "weather",
+      "patterns": [
+        "What's the weather like?",
+        "Weather today",
+        "Is it raining?"
+      ],
+      "responses": [
+        "I'm sorry, I cannot provide real-time weather information as I am a simple demo bot.",
+        "My current capabilities do not extend to fetching live weather data."
+      ]
+    },
+    {
+      "tag": "age",
+      "patterns": [
+        "How old are you?",
+        "When were you born?"
+      ],
+      "responses": [
+        "I don't have an age, I am a program.",
+        "I was just created."
+      ]
+    }
+  ]
+}
